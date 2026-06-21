@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Freelance Connect</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header>
+        <h1>Freelance Connect</h1>
+        <p>Encuentra profesionales para tu proyecto</p>
+    </header>
+
+    <section class="registro">
+        <h2>Registro de Freelancer</h2>
+
+        <input type="text" id="nombre" placeholder="Nombre">
+        <input type="text" id="habilidad" placeholder="Servicio que ofrece">
+        <button onclick="agregarFreelancer()">Registrar</button>
+    </section>
+
+    <section>
+        <h2>Freelancers Disponibles</h2>
+        <div id="listaFreelancers"></div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
